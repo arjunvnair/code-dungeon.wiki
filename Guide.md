@@ -39,7 +39,7 @@ On easy difficulty, the user's robot must navigate through a relatively straight
 ### Normal
 On normal difficulty, the user's robot must explore a branching path in order to locate the checkpoint. Because stepping on a tile more times than necessary deducts from the robot's overall efficiency, it is necessary to collect, store, and access data from previous radars in order to find the best move so that efficiency isn't deducted.
 
-<img src="http://i.imgur.com/E6fqHHV.png?1" width = 200>
+<img src="http://i.imgur.com/59V6sAw.png?1" width = 200>
 
 ### Hard
 
